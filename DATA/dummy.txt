@@ -1,0 +1,5 @@
+This is a dummy document for Agentic RAG.
+The main concept of this document is to demonstrate a multi-agent retrieval augmented generation pipeline.
+It uses a planner, a retriever, a reranker, and an answer generator.
+Agentic RAG is more flexible than traditional RAG because it can adapt its steps based on the query.
+For example, simple questions might skip the reranking step, while complex comparisons will include it.
